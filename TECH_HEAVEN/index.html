@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Heaven - Expert Computer Repair</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Decorative Background Shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <span class="brand-text">Tech Heaven</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-flex align-items-center gap-3">
+                <button class="btn btn-icon theme-toggle" id="theme-toggle">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary rounded-pill px-4">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container position-relative z-2">
+            <div class="row align-items-center text-center">
+                <div class="col-lg-8 mx-auto">
+                    <div class="badge-wrapper mb-4 fade-in-up">
+                        <span class="badge-premium">
+                            <i class="fa-solid fa-star me-2"></i> #1 Repair Service in Town
+                        </span>
+                    </div>
+                    <h1 class="display-3 fw-bold mb-4 fade-in-up delay-1">
+                        We Bring Your Tech <br>
+                        <span class="text-gradient">Back to Life</span>
+                    </h1>
+                    <p class="lead text-muted mb-5 px-lg-5 fade-in-up delay-2">
+                        Fast, reliable, and professional computer repair services.
+                        Whether it's hardware failure or software glitches, Tech Heaven is here to help you get back
+                        online.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3 fade-in-up delay-3">
+                        <a href="#book" class="btn btn-electric btn-lg rounded-pill px-5 shadow-lg hover-lift">
+                            Book Repair
+                        </a>
+                        <a href="#services" class="btn btn-outline-secondary btn-lg rounded-pill px-5 hover-lift">
+                            View Services
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="hero-graphic d-none d-lg-block">
+            <div class="circle-outer"></div>
+            <div class="circle-inner"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span
+                        class="badge rounded-pill bg-light text-primary border border-primary-subtle px-3 py-2 mb-3">What
+                        We Do</span>
+                    <h2 class="display-5 fw-bold mb-3">Expert <span class="text-gradient">Repair Services</span></h2>
+                    <p class="text-muted lead">We diagnose and fix all major issues for laptops, desktops, and gadgets.
+                        Professional service with a warranty you can trust.</p>
+                </div>
+            </div>
+
+            <div class="row g-4" id="services-container">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/hardware.jpg" alt="Hardware Repair">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Hardware Repair</h3>
+                            <p class="text-muted mb-4">Broken screens, faulty keyboards, charging ports, and motherboard
+                                repairs. We fix the physical issues holding you back.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/software.jpg" alt="Software Solutions">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Software Solutions</h3>
+                            <p class="text-muted mb-4">OS installation, virus removal, driver updates, and blue screen
+                                formatting. Get your system running smoothly again.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/data.jpg" alt="Data Recovery">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Data Recovery</h3>
+                            <p class="text-muted mb-4">Lost important files? We use advanced tools to recover data from
+                                corrupted hard drives, SSDs, and USB drives.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/speed.jpg" alt="Speed Upgrades">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Speed Upgrades</h3>
+                            <p class="text-muted mb-4">Slow computer? Upgrade your old HDD to a super-fast SSD and boost
+                                your RAM for instant performance gains.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/custom.jpg" alt="Custom PC Builds">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Custom PC Builds</h3>
+                            <p class="text-muted mb-4">Dreaming of a high-end gaming rig or workstation? We select the
+                                best parts and assemble your dream PC.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/water.jpg" alt="Water Damage">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Water Damage</h3>
+                            <p class="text-muted mb-4">Spilled coffee? Don't panic. Our chemical cleaning process can
+                                save your device if you act fast.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/virus.jpg" alt="Virus Removal">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Virus Removal</h3>
+                            <p class="text-muted mb-4">Comprehensive scanning and removal of malware, spyware, and
+                                ransomware to secure your digital life.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/network.jpg" alt="Network Setup">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Network Setup</h3>
+                            <p class="text-muted mb-4">Professional home and office network installation, Wi-Fi
+                                optimization, and security configuration.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/backup.jpg" alt="Cloud Backup">
+                        </div>
+                        <div class="service-content">
+
+                            <h3 class="h4 fw-bold mb-3">Cloud Backup</h3>
+                            <p class="text-muted mb-4">Secure automated cloud backup solutions to ensure you never lose
+                                your precious memories or work again.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 10 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/printer.jpg" alt="Printer Repair">
+                        </div>
+                        <div class="service-content">
+                            <h3 class="h4 fw-bold mb-3">Printer Repair</h3>
+                            <p class="text-muted mb-4">Fixing jams, connectivity issues, and hardware faults for all
+                                major printer brands.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 11 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/smarthome.jpg" alt="Smart Home Setup">
+                        </div>
+                        <div class="service-content">
+                            <h3 class="h4 fw-bold mb-3">Smart Home Setup</h3>
+                            <p class="text-muted mb-4">Installation and configuration of smart lights, assistants, and
+                                security systems.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 12 -->
+                <div class="col-md-6 col-lg-4 service-item">
+                    <div class="service-card h-100">
+                        <div class="service-img-wrapper">
+                            <img src="images/services/console.jpg" alt="Console Repair">
+                        </div>
+                        <div class="service-content">
+                            <h3 class="h4 fw-bold mb-3">Console Repair</h3>
+                            <p class="text-muted mb-4">Expert repairs for PlayStation, Xbox, and Nintendo Switch
+                                consoles and controllers.</p>
+                            <a href="javascript:void(0)" class="read-more mt-auto stretched-link">Learn More <i
+                                    class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="row mt-5">
+                <div class="col-12 d-flex justify-content-center">
+                    <div class="pagination-wrapper d-flex align-items-center" id="pagination-controls">
+                        <!-- JS will populate this -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="about" class="section-padding bg-light position-relative overflow-hidden">
+        <div class="shape shape-3" style="top: 10%; left: -5%;"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="Technician repairing computer"
+                            class="img-fluid rounded-4 shadow-lg position-relative z-2">
+                        <div class="experience-badge z-3">
+                            <span class="h2 fw-bold d-block mb-0">10+</span>
+                            <small>Years Exp.</small>
+                        </div>
+                        <!-- Decorative circle behind image -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-10 rounded-4"
+                            style="transform: rotate(-3deg); z-index: 1;"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span
+                        class="badge rounded-pill bg-white text-primary border border-primary-subtle px-3 py-2 mb-3 shadow-sm">Why
+                        Choose Tech Heaven</span>
+                    <h2 class="display-5 fw-bold mb-4">We Repair Devices <br> <span class="text-gradient">With Care &
+                            Precision</span></h2>
+                    <p class="text-muted lead mb-5">Your technology is essential. That's why we treat every device like
+                        our own, ensuring fast turnaround times without compromising on quality.</p>
+
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="feature-icon flex-shrink-0">
+                                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">No Fix, No Fee</h5>
+                                    <p class="text-muted small">We only charge if we solve your problem. Zero risk
+                                        diagnosis.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="feature-icon flex-shrink-0">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">90 Days Warranty</h5>
+                                    <p class="text-muted small">Peace of mind with our solid warranty on all repairs.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="feature-icon flex-shrink-0">
+                                    <i class="fa-solid fa-stopwatch"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Same Day Repair</h5>
+                                    <p class="text-muted small">Most common repairs are finished within 24 hours.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="feature-icon flex-shrink-0">
+                                    <i class="fa-solid fa-user-gear"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Expert Technicians</h5>
+                                    <p class="text-muted small">Certified professionals with years of hands-on
+                                        experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="py-5 bg-primary text-white position-relative overflow-hidden">
+        <div class="position-absolute top-0 start-0 w-100 h-100"
+            style="background: linear-gradient(135deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0) 100%);"></div>
+        <div class="container position-relative z-2">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <h2 class="display-4 fw-bold mb-0 counter" data-target="5000">0</h2>
+                    <p class="opacity-75">Repairs Completed</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-4 fw-bold mb-0 counter" data-target="98">0</h2>
+                    <p class="opacity-75">Success Rate (%)</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-4 fw-bold mb-0 counter" data-target="1500">0</h2>
+                    <p class="opacity-75">Happy Customers</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-4 fw-bold mb-0 counter" data-target="10">0</h2>
+                    <p class="opacity-75">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="py-5 border-bottom">
+        <div class="container">
+            <p class="text-center text-muted fw-bold mb-4 small text-uppercase tracking-wide">We Repair All Major Brands
+            </p>
+            <div class="brands-wrapper overflow-hidden position-relative">
+                <div class="brands-track d-flex align-items-center gap-5">
+                    <!-- Brand Logos -->
+                    <i class="fa-brands fa-apple fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-microsoft fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-android fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-linux fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-dell fa-3x text-muted opacity-50"></i>
+                    <!-- Using generic icon if brand not avail, but here styling class handles it -->
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">DELL</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">HP</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">LENOVO</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">ASUS</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">ACER</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">MSI</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">SAMSUNG</span>
+
+                    <!-- Duplicate for infinite scroll effect -->
+                    <i class="fa-brands fa-apple fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-microsoft fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-android fa-3x text-muted opacity-50"></i>
+                    <i class="fa-brands fa-linux fa-3x text-muted opacity-50"></i>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">DELL</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">HP</span>
+                    <span class="h3 fw-bold text-muted opacity-50 mb-0">LENOVO</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-padding bg-light position-relative">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <span
+                        class="badge rounded-pill bg-white text-primary border border-primary-subtle px-3 py-2 mb-3 shadow-sm">Simple
+                        Process</span>
+                    <h2 class="display-5 fw-bold mb-3">How It <span class="text-gradient">Works</span></h2>
+                    <p class="text-muted lead">Getting your device fixed shouldn't be complicated. We've streamlined our
+                        process to get you back up and running fast.</p>
+                </div>
+            </div>
+
+            <div class="row g-4 position-relative z-2">
+                <!-- Timeline line for desktop -->
+                <div class="d-none d-lg-block w-75 position-absolute top-50 start-50 translate-middle border-top border-2 border-primary border-opacity-25 z-n1"
+                    style="border-style: dashed !important;"></div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <div class="process-icon mb-4 mx-auto">
+                            <span class="h3 fw-bold mb-0 text-white">01</span>
+                        </div>
+                        <h4 class="fw-bold mb-3">Book/Drop-off</h4>
+                        <p class="text-muted small">Schedule a visit online or bring your device directly to our store.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <div class="process-icon mb-4 mx-auto">
+                            <span class="h3 fw-bold mb-0 text-white">02</span>
+                        </div>
+                        <h4 class="fw-bold mb-3">Free Diagnosis</h4>
+                        <p class="text-muted small">We inspect your device and provide a fixed price quote. No hidden
+                            fees.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <div class="process-icon mb-4 mx-auto">
+                            <span class="h3 fw-bold mb-0 text-white">03</span>
+                        </div>
+                        <h4 class="fw-bold mb-3">Expert Repair</h4>
+                        <p class="text-muted small">Our certified technicians fix your device using high-quality parts.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card text-center p-4 bg-white rounded-4 shadow-sm h-100">
+                        <div class="process-icon mb-4 mx-auto">
+                            <span class="h3 fw-bold mb-0 text-white">04</span>
+                        </div>
+                        <h4 class="fw-bold mb-3">Pickup</h4>
+                        <p class="text-muted small">Collect your fully repaired device and pay only when you are
+                            satisfied.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-0">What Our Clients <br> <span class="text-gradient">Are
+                            Saying</span></h2>
+                </div>
+                <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+                    <div class="d-flex align-items-center justify-content-lg-end gap-2">
+                        <div class="d-flex text-warning">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="fw-bold">4.9/5 Rating on Google</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="testimonial-card p-4 rounded-4 border bg-white h-100">
+                                            <div class="d-flex text-warning mb-3">
+                                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i>
+                                            </div>
+                                            <p class="mb-4 fst-italic text-muted">"Unbelievable service! My MacBook
+                                                screen was shattered and they fixed it in just 3 hours. It looks brand
+                                                new. Highly recommended!"</p>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User"
+                                                    class="rounded-circle" width="50" height="50">
+                                                <div>
+                                                    <h6 class="fw-bold mb-0">Sarah Johnson</h6>
+                                                    <small class="text-muted">Graphic Designer</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="testimonial-card p-4 rounded-4 border bg-white h-100">
+                                            <div class="d-flex text-warning mb-3">
+                                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i>
+                                            </div>
+                                            <p class="mb-4 fst-italic text-muted">"I thought I lost all my business data
+                                                when my hard drive failed. Tech Heaven recovered everything. You guys
+                                                are lifesavers!"</p>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="User"
+                                                    class="rounded-circle" width="50" height="50">
+                                                <div>
+                                                    <h6 class="fw-bold mb-0">Michael Chen</h6>
+                                                    <small class="text-muted">Business Owner</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="testimonial-card p-4 rounded-4 border bg-white h-100">
+                                            <div class="d-flex text-warning mb-3">
+                                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i>
+                                            </div>
+                                            <p class="mb-4 fst-italic text-muted">"Fast, professional, and honest
+                                                pricing. They didn't try to upsell me on things I didn't need. My gaming
+                                                PC runs smoother than ever."</p>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="User"
+                                                    class="rounded-circle" width="50" height="50">
+                                                <div>
+                                                    <h6 class="fw-bold mb-0">Emily Davis</h6>
+                                                    <small class="text-muted">Gamer</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="testimonial-card p-4 rounded-4 border bg-white h-100">
+                                            <div class="d-flex text-warning mb-3">
+                                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i>
+                                            </div>
+                                            <p class="mb-4 fst-italic text-muted">"Best repair shop in town. Staff is
+                                                friendly and explained exactly what was wrong. My laptop battery
+                                                replacement was done in 30 mins."</p>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <img src="https://randomuser.me/api/portraits/men/86.jpg" alt="User"
+                                                    class="rounded-circle" width="50" height="50">
+                                                <div>
+                                                    <h6 class="fw-bold mb-0">James Wilson</h6>
+                                                    <small class="text-muted">Student</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-center gap-3 mt-4">
+                            <button class="btn btn-outline-secondary rounded-circle" type="button"
+                                data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+                            <button class="btn btn-outline-secondary rounded-circle" type="button"
+                                data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light position-relative">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <span
+                        class="badge rounded-pill bg-white text-primary border border-primary-subtle px-3 py-2 mb-3 shadow-sm">Get
+                        In Touch</span>
+                    <h2 class="display-5 fw-bold mb-4">Ready to Fix <br> <span class="text-gradient">Your Device?</span>
+                    </h2>
+                    <p class="text-muted lead mb-5">Visit our shop or send us a message. We are here to help you get
+                        back online as fast as possible.</p>
+
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="icon-box flex-shrink-0" style="width: 50px; height: 50px; font-size: 1.25rem;">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Visit Us</h6>
+                            <p class="text-muted mb-0">123 Tech Street, Silicon Valley, CA</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="icon-box flex-shrink-0" style="width: 50px; height: 50px; font-size: 1.25rem;">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Call Us 24/7</h6>
+                            <p class="text-muted mb-0">8308103560</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 mb-5">
+                        <div class="icon-box flex-shrink-0" style="width: 50px; height: 50px; font-size: 1.25rem;">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-0">Email Us</h6>
+                            <p class="text-muted mb-0">pathanakbar026@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="rounded-4 overflow-hidden shadow-sm" style="height: 250px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555098464!2d-122.507640179461!3d37.75781499660352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1684784930123!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg rounded-4 p-4 p-md-5 h-100 bg-white contact-card">
+                        <h4 class="fw-bold mb-4">Send a Message</h4>
+                        <form id="contactForm">
+                            <div class="mb-4">
+                                <label for="name" class="form-label text-muted small fw-bold">FULL NAME</label>
+                                <input type="text" name="name" class="form-control form-control-lg bg-light border-0"
+                                    id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="form-label text-muted small fw-bold">EMAIL ADDRESS</label>
+                                <input type="email" name="email" class="form-control form-control-lg bg-light border-0"
+                                    id="email" placeholder="name@example.com" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label text-muted small fw-bold">ISSUE
+                                    DESCRIPTION</label>
+                                <textarea name="message" class="form-control bg-light border-0" id="message" rows="4"
+                                    placeholder="Tell us what's wrong..." required></textarea>
+                            </div>
+                            <button type="submit"
+                                class="btn btn-primary btn-lg w-100 rounded-pill py-3 fw-bold shadow-lg hover-lift">
+                                Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                            </button>
+                            <div id="formMessage" class="mt-3 text-center fw-bold"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3 position-relative overflow-hidden">
+
+        <div class="shape shape-3 opacity-10" style="bottom: -100px; left: -100px;"></div>
+
+        <div class="container position-relative z-2">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center gap-2 mb-4 text-white" href="javascript:void(0)">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <span class="brand-text">Tech Heaven</span>
+                    </a>
+                    <p class="text-secondary mb-4">
+                        Your trusted partner for expert computer and gadget repair. We bring life back to your devices
+                        with speed and precision.
+                    </p>
+                    <div class="d-flex gap-3 social-links">
+                        <a href="javascript:void(0)" class="btn btn-icon bg-white bg-opacity-10 border-0 text-white"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="javascript:void(0)" class="btn btn-icon bg-white bg-opacity-10 border-0 text-white"><i
+                                class="fa-brands fa-twitter"></i></a>
+                        <a href="javascript:void(0)" class="btn btn-icon bg-white bg-opacity-10 border-0 text-white"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="javascript:void(0)" class="btn btn-icon bg-white bg-opacity-10 border-0 text-white"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5 class="fw-bold mb-4">Company</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a href="#home" class="text-secondary text-decoration-none hover-white">Home</a></li>
+                        <li><a href="#about" class="text-secondary text-decoration-none hover-white">About Us</a></li>
+                        <li><a href="#services" class="text-secondary text-decoration-none hover-white">Services</a>
+                        </li>
+                        <li><a href="javascript:void(0)"
+                                class="text-secondary text-decoration-none hover-white">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5 class="fw-bold mb-4">Support</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a href="#contact" class="text-secondary text-decoration-none hover-white">Contact Us</a>
+                        </li>
+                        <li><a href="javascript:void(0)" class="text-secondary text-decoration-none hover-white">FAQ</a>
+                        </li>
+                        <li><a href="javascript:void(0)" class="text-secondary text-decoration-none hover-white">Privacy
+                                Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary text-decoration-none hover-white">Terms
+                                of Service</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Newsletter</h5>
+                    <p class="text-secondary mb-3">Subscribe to get tips and special offers.</p>
+                    <form class="position-relative">
+                        <input type="email" class="form-control form-control-lg rounded-pill pe-5 border-0"
+                            placeholder="Your email address">
+                        <button type="submit"
+                            class="btn btn-primary rounded-circle position-absolute top-50 end-0 translate-middle-y me-1 p-2"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-top border-secondary border-opacity-25 pt-4 text-center text-secondary small">
+                <p class="mb-0">&copy; 2024 Tech Heaven. All rights reserved. Designed with <i
+                        class="fa-solid fa-heart text-danger"></i> by Expert.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Buttons -->
+    <div class="scroll-buttons position-fixed bottom-0 end-0 m-4 d-flex flex-column gap-2 z-3">
+        <button id="scroll-top"
+            class="btn btn-primary rounded-circle shadow-lg p-0 d-flex align-items-center justify-content-center"
+            style="width: 50px; height: 50px; opacity: 0; visibility: hidden; transition: all 0.3s;">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+        <button id="scroll-bottom"
+            class="btn btn-secondary rounded-circle shadow-lg p-0 d-flex align-items-center justify-content-center"
+            style="width: 50px; height: 50px; transition: all 0.3s;">
+            <i class="fa-solid fa-arrow-down"></i>
+        </button>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
